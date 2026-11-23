@@ -56,6 +56,10 @@ brenton-lxx-error-finder/
 │   ├── README.md                   # Detailed documentation
 │   ├── check_breathing_marks.py    # Main script
 │   └── output/                     # Analysis results (breathing_errors.tsv)
+├── check_article_punctuation/      # Punctuation after article forms
+│   ├── README.md                   # Detailed documentation
+│   ├── check_article_punctuation.py # Main script
+│   └── output/                     # Review candidates (article_punctuation.tsv)
 ├── check_latin_characters/         # Correction verification (detects Latin chars in Greek)
 │   ├── README.md                   # Detailed documentation
 │   ├── check_latin_characters.py   # Main script
@@ -118,6 +122,15 @@ cd apply_corrections
 python3 apply_corrections.py
 ```
 Corrected files are written to `apply_corrections/grcbrent_xetex_corrected/`.
+
+### Find Punctuation After Articles
+```bash
+cd check_article_punctuation
+python3 check_article_punctuation.py
+```
+Review candidates are written to `check_article_punctuation/output/article_punctuation.tsv`,
+with line numbers, verse references, attached characters, and source context.
+See [the detector's README](check_article_punctuation/README.md) for matching rules.
 
 ## Workflow
 
@@ -246,6 +259,7 @@ This project uses multiple approaches to detect different categories of OCR erro
 | **Multiple Accent** | `check_multiple_accents.py` | OCR-merged words where two words were combined but both retained accents |
 | **Missing Accents** | `check_unaccented_words.py` | Words missing accents (filters out valid enclitics/proclitics and all-caps headings) |
 | **Breathing Marks** | `check_breathing_marks.py` | Missing/misplaced breathing marks, wrong breathing type, interior rho errors, crasis validation |
+| **Article Punctuation** | `check_article_punctuation.py` | Punctuation or other non-space characters immediately after article forms; candidates for manual review |
 
 ### Potential Future Approaches
 
