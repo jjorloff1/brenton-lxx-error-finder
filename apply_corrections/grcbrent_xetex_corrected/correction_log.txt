@@ -2,7 +2,7 @@
 CORRECTION LOG
 ================================================================================
 
-Total corrections applied: 1823
+Total corrections applied: 1841
 Corrections not found: 2
 Corrections at unexpected locations: 0
 
@@ -417,6 +417,12 @@ File: 1CH_src.tex, Line 754
   Changed: 'Ζηθὸμ' -> 'Ζηθὰν'
   Location: Chapter 23, Verse 8
 
+File: 1CH_src.tex, Line 173
+  TSV Line: 1615
+  Reference: ΠΑΡΑΛΕΙΠΟΜΕΝΩΝ Α 5:2
+  Changed: 'ἰσχύι' -> 'ἰσχύϊ'
+  Location: Chapter 5, Verse 2
+
 File: 1CH_src.tex, Line 712
   TSV Line: 262
   Reference: ΠΑΡΑΛΕΙΠΟΜΕΝΩΝ Α 21:17
@@ -614,259 +620,259 @@ File: 1CH_src.tex, Line 658
   Notes: 7 matches
 
 File: 1CH_src.tex, Line 480
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 12, Verse 10
 
 File: 1CH_src.tex, Line 465
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 43
 
 File: 1CH_src.tex, Line 460
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 38
 
 File: 1CH_src.tex, Line 457
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 35
 
 File: 1CH_src.tex, Line 449
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 27
 
 File: 1CH_src.tex, Line 433
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 11
 
 File: 1CH_src.tex, Line 335
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 14
 
 File: 1CH_src.tex, Line 330
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 9
 
 File: 1CH_src.tex, Line 328
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 7
 
 File: 1CH_src.tex, Line 322
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 1
 
 File: 1CH_src.tex, Line 315
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 35
 
 File: 1CH_src.tex, Line 301
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 21
 
 File: 1CH_src.tex, Line 299
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 19
 
 File: 1CH_src.tex, Line 292
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 12
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 315
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 7, Verse 35
 
 File: 1CH_src.tex, Line 301
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 7, Verse 21
 
 File: 1CH_src.tex, Line 300
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 7, Verse 20
 
 File: 1CH_src.tex, Line 288
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 7, Verse 8
 
 File: 1CH_src.tex, Line 287
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 7, Verse 7
 
 File: 1CH_src.tex, Line 459
-  TSV Line: 1608
+  TSV Line: 1626
   Reference: ALL
   Changed: 'ʼΗ' -> 'Ἠ'
   Location: Chapter 11, Verse 37
 
 File: 1CH_src.tex, Line 478
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 12, Verse 8
 
 File: 1CH_src.tex, Line 337
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 8, Verse 16
 
 File: 1CH_src.tex, Line 317
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 37
 
 File: 1CH_src.tex, Line 316
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 36
 
 File: 1CH_src.tex, Line 315
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 35
 
 File: 1CH_src.tex, Line 314
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 34
 
 File: 1CH_src.tex, Line 291
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 11
 
 File: 1CH_src.tex, Line 290
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 10
 
 File: 1CH_src.tex, Line 288
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 8
 
 File: 1CH_src.tex, Line 286
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 6
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 282
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 2
 
 File: 1CH_src.tex, Line 282
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 2
 
 File: 1CH_src.tex, Line 282
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 7, Verse 2
 
 File: 1CH_src.tex, Line 319
-  TSV Line: 1610
+  TSV Line: 1628
   Reference: ALL
   Changed: 'ʼΟ' -> 'Ὀ'
   Location: Chapter 7, Verse 39
 
 File: 1CH_src.tex, Line 283
-  TSV Line: 1610
+  TSV Line: 1628
   Reference: ALL
   Changed: 'ʼΟ' -> 'Ὀ'
   Location: Chapter 7, Verse 3
 
 File: 1CH_src.tex, Line 329
-  TSV Line: 1612
+  TSV Line: 1630
   Reference: ALL
   Changed: 'ʼΩ' -> 'Ὠ'
   Location: Chapter 8, Verse 8
 
 File: 1CH_src.tex, Line 317
-  TSV Line: 1612
+  TSV Line: 1630
   Reference: ALL
   Changed: 'ʼΩ' -> 'Ὠ'
   Location: Chapter 7, Verse 37
 
 File: 1CH_src.tex, Line 296
-  TSV Line: 1613
+  TSV Line: 1631
   Reference: ALL
   Changed: 'ʼΡ' -> 'Ῥ'
   Location: Chapter 7, Verse 16
@@ -1731,6 +1737,12 @@ File: 1SA_src.tex, Line 794
   Location: Chapter 31, Verse 1
   Notes: rahlf
 
+File: 1SA_src.tex, Line 166
+  TSV Line: 1612
+  Reference: ΒΑΣΙΛΕΙΩΝ Α 7:17
+  Changed: 'ʼΑρμαθάιμ' -> 'Ἀρμαθαὶμ'
+  Location: Chapter 7, Verse 17
+
 File: 1SA_src.tex, Line 535
   TSV Line: 181
   Reference: ΒΑΣΙΛΕΙΩΝ Α 20:34
@@ -2015,6 +2027,12 @@ File: 1SA_src.tex, Line 420
   Changed: 'ἐι·' -> 'ἐν'
   Location: Chapter 16, Verse 20
 
+File: 1SA_src.tex, Line 194
+  TSV Line: 1613
+  Reference: ALL
+  Changed: 'Ἐφράιμ' -> 'Ἐφραὶμ'
+  Location: Chapter 9, Verse 4
+
 File: 1SA_src.tex, Line 697
   TSV Line: 62
   Reference: ALL
@@ -2049,331 +2067,325 @@ File: 1SA_src.tex, Line 320
   Notes: 7 matches
 
 File: 1SA_src.tex, Line 697
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 26, Verse 14
 
 File: 1SA_src.tex, Line 521
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 20, Verse 20
 
 File: 1SA_src.tex, Line 454
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 17, Verse 52
 
 File: 1SA_src.tex, Line 454
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 17, Verse 52
 
 File: 1SA_src.tex, Line 425
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 17, Verse 1
 
 File: 1SA_src.tex, Line 413
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 16, Verse 13
 
 File: 1SA_src.tex, Line 408
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 16, Verse 8
 
 File: 1SA_src.tex, Line 398
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 34
 
 File: 1SA_src.tex, Line 397
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 33
 
 File: 1SA_src.tex, Line 397
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 33
 
 File: 1SA_src.tex, Line 396
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 32
 
 File: 1SA_src.tex, Line 396
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 32
 
 File: 1SA_src.tex, Line 396
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 32
 
 File: 1SA_src.tex, Line 396
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 32
 
 File: 1SA_src.tex, Line 384
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 20
 
 File: 1SA_src.tex, Line 384
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 20
 
 File: 1SA_src.tex, Line 384
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 20
 
 File: 1SA_src.tex, Line 379
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 15
 
 File: 1SA_src.tex, Line 376
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 12
 
 File: 1SA_src.tex, Line 373
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 9
 
 File: 1SA_src.tex, Line 372
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 8
 
 File: 1SA_src.tex, Line 372
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 8
 
 File: 1SA_src.tex, Line 370
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 6
 
 File: 1SA_src.tex, Line 370
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 6
 
 File: 1SA_src.tex, Line 369
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 5
 
 File: 1SA_src.tex, Line 367
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 3
 
 File: 1SA_src.tex, Line 366
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 15, Verse 2
 
 File: 1SA_src.tex, Line 362
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 51
 
 File: 1SA_src.tex, Line 362
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 51
 
 File: 1SA_src.tex, Line 361
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 50
 
 File: 1SA_src.tex, Line 361
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 50
 
 File: 1SA_src.tex, Line 359
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 48
 
 File: 1SA_src.tex, Line 358
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 47
 
 File: 1SA_src.tex, Line 329
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 18
 
 File: 1SA_src.tex, Line 314
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 3
 
 File: 1SA_src.tex, Line 314
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 3
 
 File: 1SA_src.tex, Line 274
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 12, Verse 12
 
 File: 1SA_src.tex, Line 271
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 12, Verse 9
 
 File: 1SA_src.tex, Line 270
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 12, Verse 8
 
 File: 1SA_src.tex, Line 268
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 12, Verse 6
 
 File: 1SA_src.tex, Line 257
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 11
 
 File: 1SA_src.tex, Line 256
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 10
 
 File: 1SA_src.tex, Line 248
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 11, Verse 2
 
 File: 1SA_src.tex, Line 191
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 9, Verse 1
 
 File: 1SA_src.tex, Line 191
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 9, Verse 1
 
 File: 1SA_src.tex, Line 171
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 4
 
 File: 1SA_src.tex, Line 169
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 8, Verse 2
 
-File: 1SA_src.tex, Line 166
-  TSV Line: 1606
-  Reference: ALL
-  Changed: 'ʼΑ' -> 'Ἀ'
-  Location: Chapter 7, Verse 17
-
 File: 1SA_src.tex, Line 163
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 14
 
 File: 1SA_src.tex, Line 163
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 14
 
 File: 1SA_src.tex, Line 163
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 14
 
 File: 1SA_src.tex, Line 161
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 12
 
 File: 1SA_src.tex, Line 153
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 4
 
 File: 1SA_src.tex, Line 150
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 7, Verse 1
 
 File: 1SA_src.tex, Line 684
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 26, Verse 1
@@ -3340,10 +3352,16 @@ File: 2MA_src.tex, Line 352
   Notes: 3 matches
 
 File: 2MA_src.tex, Line 280
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 8, Verse 12
+
+File: 2SA_src.tex, Line 125
+  TSV Line: 1614
+  Reference: ΒΑΣΙΛΕΙΩΝ Β 5:8
+  Changed: 'εἰσελεύσοντάι' -> 'εἰσελεύσονται'
+  Location: Chapter 5, Verse 8
 
 File: 2SA_src.tex, Line 8
   TSV Line: 1174
@@ -3675,6 +3693,12 @@ File: 3MA_src.tex, Line 92
   Reference: ΜΑΚΚΑΒΑΙΩΝ Γ 3:25
   Changed: 'ἐνδεσμοῖς' -> 'ἐν δεσμοῖς'
   Location: Chapter 3, Verse 25
+
+File: 3MA_src.tex, Line 227
+  TSV Line: 1620
+  Reference: ΜΑΚΚΑΒΑΙΩΝ Γ 7:13
+  Changed: 'ἁλληλούϊα' -> 'ἀλληλούϊα'
+  Location: Chapter 7, Verse 13
 
 File: 3MA_src.tex, Line 76
   TSV Line: 526
@@ -4805,6 +4829,13 @@ File: DEU_src.tex, Line 856
   Changed: 'εὐφρανθῆναὶ' -> 'εὐφρανθῆναι'
   Location: Chapter 30, Verse 9
 
+File: DEU_src.tex, Line 837
+  TSV Line: 1611
+  Reference: ΔΕΥΤΕΡΟΝΟΜΙΟΝ 29:19
+  Changed: 'εὐϊλατεῦσαι' -> 'εὐιλατεῦσαι'
+  Location: Chapter 29, Verse 19
+  Notes: diacritical consistency
+
 File: DEU_src.tex, Line 77
   TSV Line: 109
   Reference: ΔΕΥΤΕΡΟΝΟΜΙΟΝ 2:27
@@ -5869,6 +5900,13 @@ File: EXO_src.tex, Line 494
   Changed: 'αυτὸν' -> 'αὐτὸν'
   Location: Chapter 18, Verse 7
 
+File: EXO_src.tex, Line 188
+  TSV Line: 1607
+  Reference: ΕΞΟΔΟΣ 7:26
+  Changed: 'λεγέι' -> 'λέγει'
+  Location: Chapter 7, Verse 26
+  Notes: rahlf
+
 File: EXO_src.tex, Line 290
   TSV Line: 32
   Reference: ΕΞΟΔΟΣ 11:3
@@ -6744,6 +6782,13 @@ File: GEN_src.tex, Line 716
   Location: Chapter 25, Verse 30
   Notes: rahlf
 
+File: GEN_src.tex, Line 704
+  TSV Line: 1606
+  Reference: ΓΕΝΕΣΙΣ 25:18
+  Changed: 'Εὐϊλὰτ' -> 'Εὐιλὰτ'
+  Location: Chapter 25, Verse 18
+  Notes: diacritical consistency
+
 File: GEN_src.tex, Line 293
   TSV Line: 10
   Reference: ΓΕΝΕΣΙΣ 11:13
@@ -6821,6 +6866,13 @@ File: GEN_src.tex, Line 546
   Reference: ΓΕΝΕΣΙΣ 21:9
   Changed: 'Σάῥῥα' -> 'Σάῤῥα'
   Location: Chapter 21, Verse 9
+
+File: GEN_src.tex, Line 254
+  TSV Line: 1605
+  Reference: ΓΕΝΕΣΙΣ 10:7
+  Changed: 'Εὐϊλὰ' -> 'Εὐιλὰ'
+  Location: Chapter 10, Verse 7
+  Notes: diacritical consistency
 
 File: GEN_src.tex, Line 523
   TSV Line: 14
@@ -7046,13 +7098,13 @@ File: GEN_src.tex, Line 480
   Notes: 3 matches
 
 File: GEN_src.tex, Line 360
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 14, Verse 7
 
 File: GEN_src.tex, Line 398
-  TSV Line: 1613
+  TSV Line: 1631
   Reference: ALL
   Changed: 'ʼΡ' -> 'Ῥ'
   Location: Chapter 15, Verse 20
@@ -7557,6 +7609,12 @@ File: ISA_src.tex, Line 910
   Reference: ΗΣΑΙΑΣ 43:4
   Changed: 'Αφ' -> 'Ἀφ'
   Location: Chapter 43, Verse 4
+
+File: ISA_src.tex, Line 256
+  TSV Line: 1613
+  Reference: ALL
+  Changed: 'Ἐφράιμ' -> 'Ἐφραὶμ'
+  Location: Chapter 11, Verse 13
 
 File: ISA_src.tex, Line 1178
   TSV Line: 1064
@@ -8255,6 +8313,12 @@ File: JOB_src.tex, Line 429
   Changed: 'γνοφῳ' -> 'γνόφῳ'
   Location: Chapter 17, Verse 13
 
+File: JOB_src.tex, Line 934
+  TSV Line: 1617
+  Reference: ΙΩΒ 36:22
+  Changed: 'ἰσχύι' -> 'ἰσχύϊ'
+  Location: Chapter 36, Verse 22
+
 File: JOB_src.tex, Line 954
   TSV Line: 1591
   Reference: ΙΩΒ 37:6
@@ -8683,7 +8747,7 @@ File: JOS_src.tex, Line 666
   Location: Chapter 24, Verse 17
   Notes: 7 matches
 
-File: LAM_src.tex, Line 141
+File: LAM_src.tex, Line 142
   TSV Line: 399
   Reference: ΘΡΗΝΟΙ ΙΕΡΕΜΙΟΥ 5:2
   Changed: 'μετεστράθη' -> 'μετεστράφη'
@@ -8701,7 +8765,7 @@ File: LAM_src.tex, Line 93
   Changed: 'ἕινεκεν' -> 'εἵνεκεν'
   Location: Chapter 3, Verse 44
 
-File: LAM_src.tex, Line 161
+File: LAM_src.tex, Line 162
   TSV Line: 400
   Reference: ΘΡΗΝΟΙ ΙΕΡΕΜΙΟΥ 5:22
   Changed: 'σθόδρα' -> 'σφόδρα'
@@ -8764,6 +8828,13 @@ File: LEV_src.tex, Line 433
   Changed: 'ἐσφαγμενου' -> 'ἐσφαγμένου'
   Location: Chapter 14, Verse 51
 
+File: LEV_src.tex, Line 376
+  TSV Line: 1609
+  Reference: ΛΕΥΙΤΙΚΟΝ 13:54
+  Changed: 'τοδέυτερον' -> 'τὸ δεύτερον'
+  Location: Chapter 13, Verse 54
+  Notes: misplaced accent in original Brenton, spacing consistency
+
 File: LEV_src.tex, Line 15
   TSV Line: 1088
   Reference: ΛΕΥΙΤΙΚΟΝ 1:12
@@ -8787,6 +8858,13 @@ File: LEV_src.tex, Line 490
   Reference: ΛΕΥΙΤΙΚΟΝ 16:16
   Changed: 'ἁμαρτιῶς' -> 'ἁμαρτιῶν'
   Location: Chapter 16, Verse 16
+
+File: LEV_src.tex, Line 380
+  TSV Line: 1610
+  Reference: ΛΕΥΙΤΙΚΟΝ 13:58
+  Changed: 'δέυτερον' -> 'δεύτερον'
+  Location: Chapter 13, Verse 58
+  Notes: misplaced accent in original Brenton
 
 File: LEV_src.tex, Line 259
   TSV Line: 51
@@ -8963,6 +9041,27 @@ File: LEV_src.tex, Line 842
   Reference: ΛΕΥΙΤΙΚΟΝ 26:35
   Changed: 'γη' -> 'γῆ'
   Location: Chapter 26, Verse 35
+
+File: LEV_src.tex, Line 329
+  TSV Line: 1608
+  Reference: ALL
+  Changed: 'τοδεύτερον' -> 'τὸ δεύτερον'
+  Location: Chapter 13, Verse 7
+  Notes: spacing consistency (3 expected)
+
+File: LEV_src.tex, Line 328
+  TSV Line: 1608
+  Reference: ALL
+  Changed: 'τοδεύτερον' -> 'τὸ δεύτερον'
+  Location: Chapter 13, Verse 6
+  Notes: spacing consistency (3 expected)
+
+File: LEV_src.tex, Line 327
+  TSV Line: 1608
+  Reference: ALL
+  Changed: 'τοδεύτερον' -> 'τὸ δεύτερον'
+  Location: Chapter 13, Verse 5
+  Notes: spacing consistency (3 expected)
 
 File: LEV_src.tex, Line 117
   TSV Line: 1053
@@ -9375,6 +9474,13 @@ File: NEH_src.tex, Line 322
   Reference: ΝΕΕΜΙΑΣ 11:22
   Changed: 'Οζὶ' -> 'Ὀζὶ'
   Location: Chapter 11, Verse 22
+
+File: NEH_src.tex, Line 29
+  TSV Line: 1616
+  Reference: ΝΕΕΜΙΑΣ 2:14
+  Changed: 'ἀῒν' -> 'Ἀῒν'
+  Location: Chapter 2, Verse 14
+  Notes: capital consistency
 
 File: NEH_src.tex, Line 194
   TSV Line: 26
@@ -10042,7 +10148,7 @@ File: NUM_src.tex, Line 1258
   Notes: 23 matches
 
 File: NUM_src.tex, Line 68
-  TSV Line: 1613
+  TSV Line: 1631
   Reference: ALL
   Changed: 'ʼΡ' -> 'Ῥ'
   Location: Chapter 2, Verse 10
@@ -10295,6 +10401,12 @@ File: PSA_src.tex, Line 1782
   Changed: 'μοικαρδία' -> 'μοι καρδία'
   Location: Chapter 100, Verse 3
 
+File: PSA_src.tex, Line 2762
+  TSV Line: 1619
+  Reference: ΨΑΛΜΟΙ 150:1
+  Changed: 'Ἁλληλούϊα' -> 'Ἀλληλούϊα'
+  Location: Chapter 150, Verse 1
+
 File: PSA_src.tex, Line 837
   TSV Line: 339
   Reference: ΨΑΛΜΟΙ 49:9
@@ -10350,6 +10462,13 @@ File: PSA_src.tex, Line 1465
   Reference: ΨΑΛΜΟΙ 81:4
   Changed: 'Εξέλεσθε' -> 'Ἐξέλεσθε'
   Location: Chapter 81, Verse 4
+
+File: PSA_src.tex, Line 458
+  TSV Line: 1618
+  Reference: ΨΑΛΜΟΙ 30:6
+  Changed: 'ἀληθέιας' -> 'ἀληθείας'
+  Location: Chapter 30, Verse 6
+  Notes: rahlf
 
 File: PSA_src.tex, Line 529
   TSV Line: 335
@@ -10531,19 +10650,19 @@ File: PSA_src.tex, Line 332
   Notes: 2 matches
 
 File: PSA_src.tex, Line 6
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 1, Verse 2
 
 File: PSA_src.tex, Line 1365
-  TSV Line: 1607
+  TSV Line: 1625
   Reference: ALL
   Changed: 'ʼΕ' -> 'Ἐ'
   Location: Chapter 77, Verse 32
 
 File: PSA_src.tex, Line 1392
-  TSV Line: 1609
+  TSV Line: 1627
   Reference: ALL
   Changed: 'ʼΙ' -> 'Ἰ'
   Location: Chapter 77, Verse 59
@@ -10930,7 +11049,7 @@ File: SIR_src.tex, Line 491
   Notes: 23 matches
 
 File: SIR_src.tex, Line 833
-  TSV Line: 1611
+  TSV Line: 1629
   Reference: ALL
   Changed: 'ʼΥ' -> 'Ὑ'
   Location: Chapter 30, Verse 13b
@@ -11110,7 +11229,7 @@ File: TOB_src.tex, Line 22
   Notes: 23 matches
 
 File: TOB_src.tex, Line 9
-  TSV Line: 1606
+  TSV Line: 1624
   Reference: ALL
   Changed: 'ʼΑ' -> 'Ἀ'
   Location: Chapter 1, Verse 6
@@ -11270,49 +11389,49 @@ TSV Line 730: ΔΕΥΤΕΡΟΝΟΜΙΟΝ 3:11
 SUMMARY BY FILE
 --------------------------------------------------------------------------------
 
-1CH_src.tex: 142 corrections
+1CH_src.tex: 143 corrections
 1ES_src.tex: 42 corrections
 1KI_src.tex: 46 corrections
 1MA_src.tex: 42 corrections
-1SA_src.tex: 115 corrections
+1SA_src.tex: 116 corrections
 2CH_src.tex: 38 corrections
 2KI_src.tex: 73 corrections
 2MA_src.tex: 46 corrections
-2SA_src.tex: 40 corrections
-3MA_src.tex: 36 corrections
+2SA_src.tex: 41 corrections
+3MA_src.tex: 37 corrections
 4MA_src.tex: 124 corrections
 AMO_src.tex: 6 corrections
 BAR_src.tex: 3 corrections
 BEL_src.tex: 1 corrections
 DAG_src.tex: 24 corrections
-DEU_src.tex: 75 corrections
+DEU_src.tex: 76 corrections
 ECC_src.tex: 8 corrections
 ESG_src.tex: 23 corrections
-EXO_src.tex: 92 corrections
+EXO_src.tex: 93 corrections
 EZK_src.tex: 67 corrections
 EZR_src.tex: 10 corrections
-GEN_src.tex: 90 corrections
+GEN_src.tex: 92 corrections
 HAB_src.tex: 3 corrections
 HOS_src.tex: 11 corrections
-ISA_src.tex: 74 corrections
+ISA_src.tex: 75 corrections
 JDG_src.tex: 24 corrections
 JDT_src.tex: 21 corrections
 JER_src.tex: 34 corrections
-JOB_src.tex: 32 corrections
+JOB_src.tex: 33 corrections
 JOL_src.tex: 2 corrections
 JOS_src.tex: 63 corrections
 LAM_src.tex: 5 corrections
-LEV_src.tex: 47 corrections
+LEV_src.tex: 52 corrections
 LJE_src.tex: 19 corrections
 MAL_src.tex: 2 corrections
 MAN_src.tex: 7 corrections
 MIC_src.tex: 3 corrections
 NAM_src.tex: 2 corrections
-NEH_src.tex: 56 corrections
+NEH_src.tex: 57 corrections
 NUM_src.tex: 81 corrections
 OBA_src.tex: 1 corrections
 PRO_src.tex: 24 corrections
-PSA_src.tex: 57 corrections
+PSA_src.tex: 59 corrections
 RUT_src.tex: 6 corrections
 SIR_src.tex: 55 corrections
 SNG_src.tex: 7 corrections
