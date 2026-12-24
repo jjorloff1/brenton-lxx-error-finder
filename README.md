@@ -44,6 +44,10 @@ brenton-lxx-error-finder/
 │   ├── README.md                   # Detailed documentation
 │   ├── check_grave_accents.py      # Main script
 │   └── output/                     # Analysis results (misplaced_graves.tsv)
+├── check_misplaced_diphthong_accents/ # Diacritics on first letters of diphthongs
+│   ├── README.md                   # Detailed documentation
+│   ├── check_misplaced_diphthong_accents.py # Main script
+│   └── output/                     # Review candidates (misplaced_diphthong_accents.tsv)
 ├── check_multiple_accents/         # Multiple accent detection (merged words)
 │   ├── README.md                   # Detailed documentation
 │   ├── check_multiple_accents.py   # Main script
@@ -94,6 +98,13 @@ cd check_grave_accents
 python3 check_grave_accents.py
 ```
 Results are written to `check_grave_accents/output/`.
+
+### Find Diacritics on Diphthong First Letters
+```bash
+cd check_misplaced_diphthong_accents
+python3 check_misplaced_diphthong_accents.py
+```
+The script checks `input/Brenton-corrected.tex` by default and writes review candidates to `check_misplaced_diphthong_accents/output/misplaced_diphthong_accents.tsv`. Valid exceptions are listed in `EXCEPTION_WORDS` in the script. See [the detector's README](check_misplaced_diphthong_accents/README.md) for details.
 
 ### Find Multiple Accents (Merged Words)
 ```bash
@@ -256,6 +267,7 @@ This project uses multiple approaches to detect different categories of OCR erro
 | **Vocabulary-Based** | `check_missing_words_for_typos.py` | Non-word errors: substitution, omission, fusion, fission, orthographic variation |
 | **Sequence-Based** | `check_sequence_errors.py` | Valid-word substitutions: υ/ν/ς/σ, ε/η, ο/ω confusion; ην↔ης, οι↔αι sequences |
 | **Accent-Based** | `check_grave_accents.py` | Misplaced grave accents on non-ultimate syllables (acute→grave transcription errors) |
+| **Diphthong Diacritics** | `check_misplaced_diphthong_accents.py` | Diacritics on the first letter of a Greek diphthong, with an exception list for valid words |
 | **Multiple Accent** | `check_multiple_accents.py` | OCR-merged words where two words were combined but both retained accents |
 | **Missing Accents** | `check_unaccented_words.py` | Words missing accents (filters out valid enclitics/proclitics and all-caps headings) |
 | **Breathing Marks** | `check_breathing_marks.py` | Missing/misplaced breathing marks, wrong breathing type, interior rho errors, crasis validation |

@@ -1602,6 +1602,24 @@ ALL	κἀγὼ	κᾀγὼ
 
 ALL	Ἄγγελος Κυρίου	ἄγγελος Κυρίου	rahlf
 
+ΓΕΝΕΣΙΣ 10:7	Εὐϊλὰ	Εὐιλὰ	diacritical consistency
+ΓΕΝΕΣΙΣ 25:18	Εὐϊλὰτ	Εὐιλὰτ	diacritical consistency
+ΕΞΟΔΟΣ 7:26	λεγέι	λέγει	rahlf
+ALL	τοδεύτερον	τὸ δεύτερον	spacing consistency (3 expected)
+ΛΕΥΙΤΙΚΟΝ 13:54	τοδέυτερον	τὸ δεύτερον	misplaced accent in original Brenton, spacing consistency
+ΛΕΥΙΤΙΚΟΝ 13:58	δέυτερον	δεύτερον	misplaced accent in original Brenton
+ΔΕΥΤΕΡΟΝΟΜΙΟΝ 29:19	εὐϊλατεῦσαι	εὐιλατεῦσαι	diacritical consistency
+ΒΑΣΙΛΕΙΩΝ Α 7:17	Ἀρμαθάιμ	Ἀρμαθαὶμ
+ALL	Ἐφράιμ	Ἐφραὶμ
+ΒΑΣΙΛΕΙΩΝ Β 5:8	εἰσελεύσοντάι	εἰσελεύσονται
+ΠΑΡΑΛΕΙΠΟΜΕΝΩΝ Α 5:2	ἰσχύι	ἰσχύϊ
+ΝΕΕΜΙΑΣ 2:14	ἀῒν	Ἀῒν	capital consistency
+ΙΩΒ 36:22	ἰσχύι	ἰσχύϊ
+ΨΑΛΜΟΙ 30:6	ἀληθέιας	ἀληθείας	rahlf
+ΨΑΛΜΟΙ 150:1	Ἁλληλούϊα	Ἀλληλούϊα
+ΜΑΚΚΑΒΑΙΩΝ Γ 7:13	ἁλληλούϊα	ἀλληλούϊα
+
+
 # FINAL Diacritical Fixes (these must be the last lines in this file)
 ALL	ʼΑ	Ἀ
 ALL	ʼΕ	Ἐ
